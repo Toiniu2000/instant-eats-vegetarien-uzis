@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instant Eats - Buddha Bowl TikTok</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold','Helvetica Neue',sans-serif;
+    background: #FFEEE9;
+    color: #2D1C1C;
+    padding: 10vh 8vw;
+    line-height: 1.8;
+  }
+  .title {
+    font-size: 3.2em;
+    color: #34C88A;
+    font-weight: bold;
+    text-shadow: 0 0 12px #b4f5dd;
+    margin-bottom: 5vh;
+  }
+  .platforms {
+    font-size: 1.2em;
+    color: #34C88A;
+    margin-bottom: 10vh;
+  }
+  .platforms a {
+    color: #34C88A;
+    text-decoration: none;
+    margin: 0 0.5em;
+  }
+  .card {
+    background: #FFF3F1;
+    border-radius: 40px;
+    padding: 8vh 6vw;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  }
+  .section, .step {
+    margin-bottom: 6vh;
+    font-size: 1.25em;
+  }
+  .highlight {
+    background: #FFE0D6;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    margin-bottom: 6vh;
+    font-size: 1.1em;
+  }
+  b {
+    color: #4B2F2F;
+  }
+  ul.ingredients {
+    margin: 2vh 0 6vh 2vw;
+    font-size: 1.2em;
+    color: #3B2C2C;
+  }
+  ul.ingredients li {
+    margin-bottom: 0.8em;
+  }
+  .quiz {
+    background: #D6FFE0;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    font-size: 1.2em;
+  }
+  .quiz button {
+    margin-top: 1em;
+    padding: 0.5em 1em;
+    border-radius: 12px;
+    border: none;
+    background: #34C88A;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+  }
+  .result {
+    margin-top: 1em;
+    font-weight: bold;
+    font-size: 1.2em;
+  }
+  @media (max-width:768px) {
+    .title { font-size: 2.4em; margin-bottom: 5vh; }
+    .card { padding: 6vh 4vw; }
+    .section, .step, .highlight { font-size: 1.2em; margin-bottom: 5vh; }
+    ul.ingredients { font-size: 1.1em; }
+    .quiz { font-size: 1.1em; }
+  }
+</style>
+</head>
+<body>
+  <div class="title">🥗 Buddha Bowl TikTok</div>
+  <div class="platforms">
+    Disponible sur 
+    <a href="https://www.tiktok.com/@instant.eats7" target="_blank">TikTok</a> • 
+    <a href="https://www.instagram.com/instant_eats_" target="_blank">Instagram</a> • 
+    <a href="https://www.facebook.com/instant.eats" target="_blank">Facebook</a>
+  </div>
+  <div class="card">
+    <div class="section"><b>Temps :</b> 25 min | <b>Style :</b> Végétarien TikTok | <b>Difficulté :</b> Facile | <b>Budget :</b> 💸</div>
+    <div class="section"><b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>100 g quinoa</li>
+        <li>1 avocat bien mûr</li>
+        <li>1 carotte râpée</li>
+        <li>1 poignée de chou rouge émincé</li>
+        <li>Pois chiches rôtis au paprika</li>
+        <li>1 c. à soupe de graines de sésame</li>
+        <li>Sauce tahini maison (tahini + citron + miel + eau)</li>
+        <li>Sel, poivre</li>
+      </ul>
+    </div>
+
+    <div class="step"><b>1.</b> Cuire le quinoa selon instructions du paquet, puis laissez refroidir légèrement.
+      <div class="highlight">💡 Astuce & Fun-fact : Bien rincer le quinoa avant cuisson enlève l’amertume. ⚡ Motivation : La base parfaite pour un bowl Instagramable !</div>
+    </div>
+    <div class="step"><b>2.</b> Couper l’avocat en tranches fines et râper la carotte et le chou rouge.
+      <div class="highlight">💡 Astuce & Fun-fact : Le contraste de couleurs rend le plat plus appétissant. ⚡ Motivation : Même simple, un visuel fort = viral sur TikTok.</div>
+    </div>
+    <div class="step"><b>3.</b> Rôtir les pois chiches 15 min à 200°C avec paprika, sel et huile d’olive.
+      <div class="highlight">💡 Astuce & Fun-fact : Le croquant apporte la texture contrastante essentielle. ⚡ Motivation : Le croquant = satisfaction instantanée pour vos followers.</div>
+    </div>
+    <div class="step"><b>4.</b> Assembler dans un bol : quinoa, légumes, pois chiches, graines de sésame et sauce tahini. Mélanger juste avant de déguster.
+      <div class="highlight">💡 Astuce & Fun-fact : Mélanger au dernier moment garde la fraîcheur et le croquant. ⚡ Motivation : L’équilibre parfait = succès garanti.</div>
+    </div>
+
+    <div class="quiz">
+      <b>Quiz Interactif :</b><br>
+      Quel ingrédient apporte le croquant au Buddha Bowl ?
+      <form id="quizBowl">
+        <input type="radio" name="q1" value="A" id="A"><label for="A"> A) Avocat</label><br>
+        <input type="radio" name="q1" value="B" id="B"><label for="B"> B) Pois chiches rôtis</label><br>
+        <input type="radio" name="q1" value="C" id="C"><label for="C"> C) Quinoa</label><br>
+        <button type="button" onclick="checkQuiz()">Valider</button>
+        <div class="result" id="quizResult"></div>
+      </form>
+    </div>
+
+    <p style="font-size:0.8em;color:#888;">Participe au challenge #InstantEatsChallenge – Merci pour le soutien 🙏</p>
+  </div>
+
+<script>
+  function checkQuiz() {
+    const radios = document.getElementsByName('q1');
+    let selected = '';
+    for (let r of radios) {
+      if (r.checked) { selected = r.value; break; }
+    }
+    const resultDiv = document.getElementById('quizResult');
+    if(selected === 'B'){
+      resultDiv.textContent = '✅ Correct ! Les pois chiches apportent le croquant parfait.';
+      resultDiv.style.color = 'green';
+    } else if(selected){
+      resultDiv.textContent = '❌ Incorrect. Essaie encore ! Astuce : les pois chiches rôtis ajoutent le croquant.';
+      resultDiv.style.color = 'red';
+    } else {
+      resultDiv.textContent = '⚠️ Sélectionne une réponse pour valider.';
+      resultDiv.style.color = 'orange';
+    }
+  }
+</script>
+</body>
+</html>
